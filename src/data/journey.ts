@@ -10,7 +10,7 @@ export const journeyContent: JourneyContent = {
     { text: ' live.' },
   ],
   description:
-    'A chronological log of internships, 24-hour hackathons, live campus platforms I built and ran, and the academic milestones shaping my engineering practice.',
+    'Internships, 24-hour hackathons, live campus platforms I built and ran, and the milestones behind them.',
   filters: [
     { id: 'all', label: 'All' },
     { id: 'hackathons', label: 'Hackathons & Builds' },
@@ -26,6 +26,7 @@ export const journeyContent: JourneyContent = {
       badge: 'SYSTEM DESIGN',
       title: 'DT 2.0 Pilot Study (Batch 2) & SNS Workbench',
       organization: 'SNS Institutions · Design Thinking & Architecture Cohort',
+      impact: 'Designed the system on paper before writing production code.',
       summary:
         'Shifted from implementation-first coding to structured problem discovery, user framing, and system architecture mapping before writing production code.',
       highlights: [
@@ -42,6 +43,7 @@ export const journeyContent: JourneyContent = {
       badge: 'HOST & EMCEE',
       title: 'OBLIVION’26 — 24-Hour Hackathon Host & Coordinator',
       organization: 'SNS College of Technology · 24-Hour Hackathon',
+      impact: 'Anchored a 24-hour hackathon from kickoff to finale.',
       summary:
         'Hosted and anchored a 24-hour hackathon from kickoff to finale—managing stage transitions, live announcements, participant energy, and real-time operational curveballs.',
       highlights: [
@@ -57,6 +59,7 @@ export const journeyContent: JourneyContent = {
       badge: 'HACKATHON',
       title: 'LUNARA’26 National Level Technical Symposium Hackathon',
       organization: 'Bannari Amman Institute of Technology · CogniCore',
+      impact: 'Built CogniCore: real-time distraction detection, fully on-device.',
       summary:
         'Built CogniCore—an on-device AI focus enforcement and active-recall web application engineered to detect distraction in real time rather than relying on passive timers.',
       highlights: [
@@ -72,6 +75,7 @@ export const journeyContent: JourneyContent = {
       badge: 'COORDINATOR & DEV',
       title: 'Appathon | TEXPERIA 2K26 — Portal & Event Execution',
       organization: 'SNS College of Technology · 150+ Participants · 13 Colleges',
+      impact: 'Ran a live competition portal for 150+ participants from 13 colleges.',
       summary:
         'Developed and operated a custom competition web portal used in real time by 150+ participants from 13 colleges.',
       highlights: [
@@ -87,6 +91,7 @@ export const journeyContent: JourneyContent = {
       badge: 'COORDINATOR & DEV',
       title: 'DebugArena — Break the Bug. Beat the Clock.',
       organization: 'Synapse2K26 · SNS College of Technology · 50+ Participants',
+      impact: 'Shipped a live Python debugging arena for 50+ participants.',
       summary:
         'Architected, deployed, and coordinated a real-time competitive Python debugging platform for 50+ concurrent participants.',
       highlights: [
@@ -102,6 +107,7 @@ export const journeyContent: JourneyContent = {
       badge: '24H HACKATHON',
       title: 'Brilliant Bharath Hackathon 2K26 — Brain Graph',
       organization: 'Jansons Institute of Technology & CSIR–SERC · Coimbatore',
+      impact: 'Built Brain Graph in 24 hours, a learning platform that adapts to focus.',
       summary:
         'Built Brain Graph in 24 hours after drawing mystery prompt code "4 C,G."—an adaptive learning platform that models learner attention and cognitive state.',
       highlights: [
@@ -117,6 +123,7 @@ export const journeyContent: JourneyContent = {
       badge: 'BUILDATHON',
       title: 'India AI Impact Buildathon — Agentic Honey-Pot & Voice Defense',
       organization: 'National AI Buildathon · AI Security Track',
+      impact: 'Deployed a scam-intelligence API and a deepfake voice detector, live.',
       summary:
         'Built and deployed an automated scam intelligence extraction API alongside a FastAPI deepfake voice detector.',
       highlights: [
@@ -132,6 +139,7 @@ export const journeyContent: JourneyContent = {
       badge: 'INTERNSHIP',
       title: 'Web Development Intern',
       organization: 'Lamda Tech Softics',
+      impact: 'Built responsive, component-driven interfaces in Next.js.',
       summary:
         'Built responsive, component-driven web interfaces with clean layout hierarchy, smooth transitions, and mobile-first precision.',
       highlights: [
@@ -147,6 +155,7 @@ export const journeyContent: JourneyContent = {
       badge: 'SYSTEM BUILD',
       title: 'IoT-Based Flood Monitoring & Early Warning System',
       organization: 'Real-Time Environmental Telemetry & Citizen Reporting',
+      impact: 'Turned live ESP32 sensor data into location-specific flood alerts.',
       summary:
         'Engineered a dual-module river and urban drainage monitoring system delivering location-specific flood risk alerts.',
       highlights: [
@@ -162,6 +171,7 @@ export const journeyContent: JourneyContent = {
       badge: 'SIH25038',
       title: 'Smart India Hackathon — Blockchain-Based Blue Carbon Registry',
       organization: 'Smart India Hackathon 2025 · Team Lead',
+      impact: 'Led a team anchoring IoT sensor data into tamper-evident blocks.',
       summary:
         'Built an IoT-and-blockchain environmental data registry anchoring ESP32 sensor telemetry into tamper-evident blocks.',
       highlights: [
@@ -177,6 +187,7 @@ export const journeyContent: JourneyContent = {
       badge: 'CERTIFIED',
       title: 'Microsoft Certified: Azure AI Fundamentals',
       organization: 'Microsoft',
+      impact: 'Certified in core ML, vision, NLP, and responsible AI.',
       summary:
         'Validated foundational machine learning workflows, computer vision, natural language processing, and responsible AI design principles.',
       tags: ['Azure AI', 'Machine Learning', 'Responsible AI'],
@@ -188,6 +199,7 @@ export const journeyContent: JourneyContent = {
       badge: 'INTERNSHIP',
       title: 'UI/UX Design Intern',
       organization: 'Lamda Tech Softics',
+      impact: 'Turned user flows into Figma prototypes ready for developer handoff.',
       summary:
         'Designed wireframes, interface layouts, and interactive user flows focused on clarity and developer handoff readiness.',
       highlights: [
@@ -203,6 +215,7 @@ export const journeyContent: JourneyContent = {
       badge: 'IDEATHON',
       title: 'Ideathon: "Revealing Science Problems" — Climate Geoengineering',
       organization: 'Technical Ideathon · Co-Presented with Ojashvini Gnana Sekar',
+      impact: 'Weighed climate geoengineering efficacy against governance risk.',
       summary:
         'Researched and presented large-scale climate intervention mechanisms, weighing atmospheric efficacy against global governance risks.',
       highlights: [
@@ -217,6 +230,7 @@ export const journeyContent: JourneyContent = {
       badge: 'DSA SPRINT',
       title: 'Collaborative DSA & LeetCode Problem-Solving Cohort',
       organization: '2nd Semester · Peer Engineering Initiative',
+      impact: 'Sharpened algorithm fluency through peer problem-solving.',
       summary:
         'Practiced algorithmic problem solving in a team setting—comparing edge-case strategies, complexity tradeoffs, and readable code structure.',
       highlights: [
@@ -231,6 +245,7 @@ export const journeyContent: JourneyContent = {
       badge: 'EDUCATION',
       title: 'B.E. in Computer Science & Engineering',
       organization: 'SNS College of Technology, Coimbatore · CGPA: 8.83 / 10',
+      impact: 'Studying systems, networks, full-stack, and cybersecurity at 8.83 CGPA.',
       summary:
         'Undergraduate Computer Science program focused on systems engineering, computer networks, full-stack development, and cybersecurity.',
       highlights: [

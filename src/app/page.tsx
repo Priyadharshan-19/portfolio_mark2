@@ -1,15 +1,9 @@
+
 import { HeroSection } from '@/components/sections/HeroSection';
 import { AboutSection } from '@/components/sections/AboutSection';
 import { JourneySection } from '@/components/sections/JourneySection';
 import { SectionShell } from '@/components/layout/SectionShell';
 
-/**
- * Phase 3 progressive assembly:
- * - Section 1: HeroSection (complete)
- * - Section 2: AboutSection (complete)
- * - Section 3: JourneySection (complete)
- * - Sections 4–10: Stubs replaced one by one after your approval
- */
 const REMAINING_STUBS = [
   { id: 'projects', label: '04 · Featured Projects (Next)' },
   { id: 'arsenal', label: '05 · Technical Arsenal (Pending)' },
